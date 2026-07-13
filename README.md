@@ -2,53 +2,52 @@
 
 **English** · [Русский ниже](#привет-я-егор-)
 
-I build practical web products end-to-end — from the booking form a student taps on
-their phone to the payment webhook and the daily cron behind it.
+I build web products end-to-end: frontend, backend, bots, payments, analytics — and ship
+them to production.
 
-## Featured project
+## Projects
 
-### [zapis](https://github.com/eg000by/zapis) — tutoring bookings & CRM
+- **[zapis](https://github.com/eg000by/zapis)** — tutoring bookings & CRM, in production
+  with real students and payments. Google Calendar as the schedule's source of truth,
+  full management from a Telegram bot, YooKassa payments, 141 scenario tests.
+  *Next.js · TypeScript · PostgreSQL*
+- **[оГород / samara-go](https://github.com/eg000by/samara-go)** — location-based farm
+  game on a real city map: seeds spawn around you and are picked up Pokémon-GO-style,
+  every action feeds a BI dashboard (DataLens). [Play](https://samara-go.web.app).
+  *React · FastAPI · Supabase*
+- **[Egorii / music-quiz](https://github.com/eg000by/music-quiz)** — free real-time music
+  quiz (guess the track and the year): solo, with friends or quick match.
+  [egorii.fun](https://egorii.fun). *React · Firebase*
+- **[muwa](https://github.com/eg000by/muwa)** — website for a Samara coffee shop: daily
+  showcase, takeaway pre-orders with QR pickup, gift certificates, live stop-list sync
+  with the POS. *Next.js · Tailwind*
 
-A production service running daily with real students and real payments:
-
-- 📅 **Google Calendar as the schedule's source of truth** — recurring bookings are
-  `RRULE` events; cancellations, reschedules and payment-status colors are done with
-  exception instances and `extendedProperties`, no duplicated scheduler state.
-- 🤖 **The whole business is run from a Telegram bot** — confirmations with inline
-  buttons, a full CRM (students, invoices, notes), morning digests, and opt-in service
-  notifications for students.
-- 💳 **Money done carefully** — integer kopecks, a pure "balance walk" that derives
-  debt / paid-until / credit from one computation, idempotent auto-invoicing, and a
-  YooKassa webhook that re-fetches payment status instead of trusting the notification.
-- ✅ **141 scenario tests** over the real route handlers, powered by an in-memory fake
-  of the Google Calendar API (recurrence expansion, `EXDATE`, exception semantics).
-
-**Stack:** TypeScript · Next.js 14 (App Router) · PostgreSQL + Drizzle ORM ·
-Telegram Bot API · Google Calendar API · YooKassa · Vitest · Vercel
+**Stack:** TypeScript · React / Next.js · Node.js · Python (FastAPI) · PostgreSQL ·
+Firebase / Supabase · Vitest / Playwright · Vercel / Render
 
 ---
 
 # Привет, я Егор 👋
 
-Делаю практичные веб-продукты целиком — от формы записи, которую ученик открывает с
-телефона, до платёжного вебхука и утреннего крона за ней.
+Делаю веб-продукты целиком — фронтенд, бэкенд, боты, оплаты, аналитика — и довожу их
+до продакшена.
 
-## Главный проект
+## Проекты
 
-### [zapis](https://github.com/eg000by/zapis) — запись на занятия и CRM репетитора
+- **[zapis](https://github.com/eg000by/zapis)** — запись на занятия и CRM репетитора,
+  в бою с реальными учениками и оплатами. Google Calendar как источник правды
+  расписания, всё управление из Telegram-бота, оплаты ЮKassa, 141 сценарный тест.
+  *Next.js · TypeScript · PostgreSQL*
+- **[оГород / samara-go](https://github.com/eg000by/samara-go)** — геолокационная
+  игра-ферма на реальной карте города: семена собираются рядом с игроком (как в
+  Pokémon GO), каждое действие уходит в BI-дашборд (DataLens).
+  [Играть](https://samara-go.web.app). *React · FastAPI · Supabase*
+- **[Egorii / music-quiz](https://github.com/eg000by/music-quiz)** — бесплатная
+  музыкальная викторина в реальном времени (угадай трек и год): соло, с друзьями или
+  быстрый матч. [egorii.fun](https://egorii.fun). *React · Firebase*
+- **[muwa](https://github.com/eg000by/muwa)** — сайт самарской кофейни: витрина дня,
+  предзаказ «с собой» с QR-получением, сертификаты, стоп-лист в реальном времени из
+  кассовой системы. *Next.js · Tailwind*
 
-Боевой сервис, который каждый день работает с реальными учениками и оплатами:
-
-- 📅 **Google Calendar — источник правды расписания**: повторяющиеся брони — события с
-  `RRULE`; отмены, переносы и цвета оплат — инстансы-исключения и `extendedProperties`,
-  без дублирующего состояния планировщика.
-- 🤖 **Всё управление — из Telegram-бота**: подтверждения inline-кнопками, полная CRM
-  (ученики, счета, заметки), утренние дайджесты и сервисные уведомления ученикам.
-- 💳 **Аккуратные деньги**: целые копейки, «балансовый проход», из которого одним
-  вычислением получаются долг / «оплачено до» / остаток, идемпотентные автосчета и
-  вебхук ЮKassa, который перечитывает статус платежа вместо доверия уведомлению.
-- ✅ **141 сценарный тест** поверх настоящих роутов на in-memory фейке Google Calendar
-  API (развёртка повторов, `EXDATE`, семантика исключений).
-
-**Стек:** TypeScript · Next.js 14 (App Router) · PostgreSQL + Drizzle ORM ·
-Telegram Bot API · Google Calendar API · ЮKassa · Vitest · Vercel
+**Стек:** TypeScript · React / Next.js · Node.js · Python (FastAPI) · PostgreSQL ·
+Firebase / Supabase · Vitest / Playwright · Vercel / Render
