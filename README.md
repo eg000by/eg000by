@@ -9,7 +9,8 @@ them to production.
 
 - **[zapis](https://github.com/eg000by/zapis)** — tutoring bookings & CRM, in production
   with real students and payments. Google Calendar as the schedule's source of truth,
-  full management from a Telegram bot, YooKassa payments, 142 scenario tests + 12 Playwright e2e.
+  full management from a Telegram bot, YooKassa payments, opt-in lesson reminders for
+  students, 268 tests + 27 Playwright e2e.
   *Next.js · TypeScript · PostgreSQL*
 - **[оГород / samara-go](https://github.com/eg000by/samara-go)** — location-based farm
   game on a real city map: seeds spawn around you and are picked up Pokémon-GO-style,
@@ -36,7 +37,8 @@ Firebase / Supabase · Vitest / Playwright · Vercel / Render
 
 - **[zapis](https://github.com/eg000by/zapis)** — запись на занятия и CRM репетитора,
   в бою с реальными учениками и оплатами. Google Calendar как источник правды
-  расписания, всё управление из Telegram-бота, оплаты ЮKassa, 142 сценарных теста + 12 e2e на Playwright.
+  расписания, всё управление из Telegram-бота, оплаты ЮKassa, напоминания ученикам
+  в Telegram, 268 тестов + 27 e2e на Playwright.
   *Next.js · TypeScript · PostgreSQL*
 - **[оГород / samara-go](https://github.com/eg000by/samara-go)** — геолокационная
   игра-ферма на реальной карте города: семена собираются рядом с игроком (как в
